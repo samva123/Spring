@@ -24,4 +24,4 @@ public class SpringCoreDemo2Application {
 }
 
 //@AutoConfiguration is used by spring boot to create
-//beans of some class that he create by himself 
+//beans of some class that he create by himself
