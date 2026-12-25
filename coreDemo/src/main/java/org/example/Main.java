@@ -10,7 +10,13 @@ public class Main {
     public static void main(String[] args) {
 
 //      NotificationService noti = new EmailService();
+        // constructor way
 //      OrderService order = new OrderService(noti);
+
+        //setter way
+//        OrderService order  = new OrderService();
+//        order.setNotification(noti);
+
 //      order.placeOrder();
 
         ApplicationContext context = new AnnotationConfigApplicationContext(AppConfig.class);

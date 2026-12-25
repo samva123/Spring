@@ -1,0 +1,6 @@
+we used te constructor ting for orderservice.java because it was breaking te open close and single responisbility principle
+
+IOC is a idea or principle and DI is a way ot technique to achieve that
+
+
+create , manage and connect object will be done by IOC
