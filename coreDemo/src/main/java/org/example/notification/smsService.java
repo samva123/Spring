@@ -1,10 +1,13 @@
 package org.example.notification;
 
 import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.context.annotation.Primary;
 import org.springframework.stereotype.Component;
 
-//    @Component
+    @Component
 //    @Qualifier
+
+    //@Primary
     public class smsService implements NotificationService {
 
         public void sendsms(){

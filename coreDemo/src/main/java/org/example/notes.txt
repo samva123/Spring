@@ -4,3 +4,32 @@ IOC is a idea or principle and DI is a way ot technique to achieve that
 
 
 create , manage and connect object will be done by IOC
+
+
+
+what is reflection api?
+
+Class<student>c1 = Student.class
+c1 is not a student object but it has metadata of student class
+it will store everything about the class
+spring needs because if he wants to create a object of a class he needs its metadata
+
+
+
+Bean definition: bean name , bean class , scope , dependency
+we create spring definition instead of creating a object we make definition because it needs to manage them also
+
+1. start the container
+2. Spring read appconfig
+3. spring processes @componentscan
+4. spring finds @component class
+5. spring creates bean definition
+6. Spring starts creating object
+7. applicaion uses the bean
+
+
+
+when @component will fail ?
+
+1. when we make a user class and it need some paramters in constructor
+2. when we will use an external library and whose code we are using and that is a .class code so we also can not make a compinent of this 

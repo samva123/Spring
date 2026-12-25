@@ -4,9 +4,9 @@ import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.context.annotation.Primary;
 import org.springframework.stereotype.Component;
 
-    //@Primary
+    @Primary
 //    @Qualifier("cp")
-//   @Component
+   @Component
     public class EmailService implements NotificationService {
 
         public void sendNotification(){
