@@ -25,8 +25,8 @@ public class Main {
         OrderService order  = context.getBean(OrderService.class);
         order.placeOrder();
 
-        EmailService email = context.getBean(EmailService.class);
-        email.sendNotification();
+//        EmailService email = context.getBean(EmailService.class);
+//        email.sendNotification();
 
 //        User user = context.getBean(User.class);
 //        System.out.println(user.getName());

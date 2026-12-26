@@ -1,3 +1,5 @@
+
+
 if we keep the scope singleton then the order service object will be crated even if no one is calling it because spring handle it when it is upping th ioc container but if it is prototype then the object will not be created
 
 Single -> Eager initialization
