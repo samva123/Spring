@@ -14,7 +14,7 @@
 
 <!--    <bean id = "orderService" class = "org.example.OrderService">-->
 <!--       <property name="paymentService"  ref = "paymentService"/>-->
-<!--&lt;!&ndash;        this name is the name of setter after set&ndash;&gt;-->
+<!--&lt;!&ndash;        this name is the name of setter after set &ndash;&gt;-->
 <!--    </bean>-->
 
 <!--    <bean id = "orderService" class = "org.example.OrderService">-->
